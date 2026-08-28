@@ -34,3 +34,19 @@ install.packages(c("tidyverse", "knitr", "rmarkdown", "lubridate"))
 ├── Reflection.md                    # Assignment reflection & AI ethics
 └── LICENSE                          # MIT License
 git clone [https://github.com/your-username/markdown-buddy-](https://github.com/your-username/markdown-buddy-)[yourname].git
+source("R/sales_analysis.R")
+library(tidyverse)
+
+# Load synthetic transaction data
+sales_data <- read_csv("data/synthetic_retail_sales.csv")
+
+# Compute regional revenue metrics
+regional_summary <- sales_data %>%
+  group_by(region) %>%
+  summarise(
+    total_revenue = sum(sales_amount, na.rm = TRUE),
+    avg_order_val  = mean(sales_amount, na.rm = TRUE)
+  )
+
+print(regional_summary)
+
