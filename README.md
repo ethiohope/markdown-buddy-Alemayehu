@@ -29,5 +29,7 @@ markdown-buddy-Alemayehu/
 ├── docs/
 │   └── sales_analysis_docs.Rmd      # R Markdown script documentation
 ├── README.md                        # Repository overview & setup guide
+# Install required CRAN packages
+install.packages(c("tidyverse", "knitr", "rmarkdown", "lubridate"))
 ├── Reflection.md                    # Assignment reflection & AI ethics
 └── LICENSE                          # MIT License
