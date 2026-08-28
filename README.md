@@ -33,3 +33,4 @@ markdown-buddy-Alemayehu/
 install.packages(c("tidyverse", "knitr", "rmarkdown", "lubridate"))
 ├── Reflection.md                    # Assignment reflection & AI ethics
 └── LICENSE                          # MIT License
+git clone [https://github.com/your-username/markdown-buddy-](https://github.com/your-username/markdown-buddy-)[yourname].git
