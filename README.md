@@ -179,33 +179,6 @@ I followed the required 3-step verification pattern:
 > *"Review the Markdown for syntax errors and suggest 2 improvements for clarity."*
 ```
 
----
 
-### Step-by-Step GitHub Setup Guide
-
-1. **Local Folder Creation**:
-   - Create a local folder named `markdown-buddy-[yourname]` (e.g., `markdown-buddy-alex-smith`).
-   - Create two subfolders: `data/` and `docs/`.
-
-2. **File Placement**:
-   - Save **File 1** as `README.md` in the root folder.
-   - Save **File 2** as `sales_analysis_docs.Rmd` inside the `docs/` folder.
-   - Save **File 3** as `Reflection.md` in the root folder.
-
-3. **Push to GitHub**:
-   ```bash
-   cd markdown-buddy-[yourname]
-   git init
-   git add .
-   git commit -m "Initial submission for Markdown Buddy documentation assignment"
-   git branch -M main
-   git remote add origin https://github.com/your-username/markdown-buddy-[yourname].git
-   git push -u origin main
-   ```
-
-4. **LMS Submission Check**:
-   - Submit the repository URL (or ZIP file of the repository) on your LMS assignment portal as required.
-
-<FollowUp label="Would you like me to generate a synthetic sales dataset (CSV format) to place in your data/ folder?" query="Generate a synthetic retail sales CSV file containing 20 rows of sample transaction data."/>
 glimpse(df)
 stopifnot(all(c("transaction_id", "date", "region", "sales_amount") %in% names(df)))
